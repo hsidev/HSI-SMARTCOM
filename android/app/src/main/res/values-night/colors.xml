@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed">#5EEAD4</color>
+
+    <color name="bg">#06141A</color>
+    <color name="surface">#0F2329</color>
+    <color name="surface_variant">#0A2A2E</color>
+    <color name="on_surface">#E6FFF8</color>
+    <color name="on_surface_variant">#A5BFC1</color>
+    <color name="outline_variant">#143437</color>
+
+    <color name="primary_container">#0D4347</color>
+    <color name="on_primary_container">#A8F0E3</color>
+
+    <color name="glass_fill">#1AFFFFFF</color>           <!-- ~0.10 alpha white -->
+    <color name="glass_stroke">#2EFFFFFF</color>         <!-- ~0.18 alpha white -->
+    <color name="glass_chip">#2E5EEAD4</color>           <!-- ~0.18 alpha mint -->
+
+    <color name="online_green">#5EEAD4</color>
+    <color name="idle_orange">#F5B042</color>
+    <color name="warn">#F47171</color>
+    <color name="accept_green">#22C55E</color>
+
+    <color name="tile_blue">#5EEAD4</color>
+    <color name="tile_purple">#2DD4A4</color>
+    <color name="tile_gray">#0E7C8A</color>
+
+    <color name="call_bg">#06141A</color>
+    <color name="call_button">#26FFFFFF</color>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accept_green">#22C55E</color>
+    <color name="bg">#06141A</color>
+    <color name="call_bg">#06141A</color>
+    <color name="call_button">#26FFFFFF</color>
+    <color name="glass_chip">#2E5EEAD4</color>
+    <color name="glass_fill">#1AFFFFFF</color>
+    <color name="glass_stroke">#2EFFFFFF</color>
+    <color name="idle_orange">#F5B042</color>
+    <color name="on_primary_container">#A8F0E3</color>
+    <color name="on_surface">#E6FFF8</color>
+    <color name="on_surface_variant">#A5BFC1</color>
+    <color name="online_green">#5EEAD4</color>
+    <color name="outline_variant">#143437</color>
+    <color name="primary_container">#0D4347</color>
+    <color name="seed">#5EEAD4</color>
+    <color name="surface">#0F2329</color>
+    <color name="surface_variant">#0A2A2E</color>
+    <color name="tile_blue">#5EEAD4</color>
+    <color name="tile_gray">#0E7C8A</color>
+    <color name="tile_purple">#2DD4A4</color>
+    <color name="warn">#F47171</color>
+    <style name="Theme.Intercom" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seed</item>
+        <item name="colorOnPrimary">#0A2A2E</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+        <item name="colorError">@color/warn</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="o_mr1">false</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.Intercom.Large</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.Intercom.Medium</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.Intercom.Small</item>
+    </style>
+</resources>

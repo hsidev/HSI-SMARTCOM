@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($path = \"C:\\\\Users\\\\MAX - DEV\\\\Downloads\\\\Intercom App _standalone_.html\"; $size = \\(Get-Item $path\\).Length; Write-Output \"Size: $\\([math]::Round\\($size/1MB, 2\\)\\) MB\"; $reader = [IO.StreamReader]::new\\($path\\); 1..183 | ForEach-Object { $reader.ReadLine\\(\\) | Out-Null }; $manifestLine = $reader.ReadLine\\(\\); Write-Output \"Manifest line length: $\\($manifestLine.Length\\)\"; $reader.ReadLine\\(\\) | Out-Null; $closingTag = $reader.ReadLine\\(\\); Write-Output \"Closing: $closingTag\"; $templateLine = $reader.ReadLine\\(\\); Write-Output \"Template line length \\(first 800 chars\\):\"; Write-Output $templateLine.Substring\\(0, [Math]::Min\\(800, $templateLine.Length\\)\\); $reader.Close\\(\\))",
+      "PowerShell($path = \"C:\\\\Users\\\\MAX - DEV\\\\Downloads\\\\Intercom App _standalone_.html\"; $reader = [IO.StreamReader]::new\\($path\\); $lineNum = 0; while \\(-not $reader.EndOfStream\\) { $lineNum++; $line = $reader.ReadLine\\(\\); if \\($line.Length -gt 100\\) { Write-Output \"Line ${lineNum}: length=$\\($line.Length\\), preview=$\\($line.Substring\\(0, 200\\)\\)\" } }; $reader.Close\\(\\))",
+      "Bash(node _extract_bundle.js \"C:/Users/MAX - DEV/Downloads/Intercom App _standalone_.html\")"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\item_recent_call.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\item_recent_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\activity_emergency_broadcast.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\activity_emergency_broadcast.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\item_directory_device.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\item_directory_device.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\widget_device_item.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\widget_device_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\fragment_history.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "com.example.intercom.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.example.intercom.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\widget_intercom.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\widget_intercom.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\item_history_call.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\item_history_call.xml"
+    },
+    {
+        "merged": "com.example.intercom.app-mergeDebugResources-34:/layout/fragment_settings.xml",
+        "source": "com.example.intercom.app-main-37:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.intercom.app-mergeDebugResources-34:/layout/widget_intercom.xml",
+        "source": "com.example.intercom.app-main-37:/layout/widget_intercom.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\item_active_device.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\item_active_device.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\activity_call.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\activity_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\fragment_devices.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\fragment_devices.xml"
+    },
+    {
+        "merged": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-mergeDebugResources-34:\\layout\\item_history_header.xml",
+        "source": "C:\\Users\\MAX - DEV\\.gradle\\daemon\\8.4\\com.example.intercom.app-main-37:\\layout\\item_history_header.xml"
+    }
+]

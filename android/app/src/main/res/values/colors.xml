@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aurora light palette -->
+    <color name="seed">#0D6B6E</color>
+
+    <color name="bg">#E9F7F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#DCEFE7</color>
+    <color name="on_surface">#0A2A2E</color>
+    <color name="on_surface_variant">#5C7A7D</color>
+    <color name="outline_variant">#C4DCD3</color>
+
+    <color name="primary_container">#C7EDE3</color>
+    <color name="on_primary_container">#063B40</color>
+
+    <!-- Aurora animated bg stops (light) -->
+    <color name="aurora_light_base">#E9F7F0</color>
+    <color name="aurora_light_1">#D4F5E9</color>
+    <color name="aurora_light_2">#7FD1C0</color>
+    <color name="aurora_light_3">#A8E8D0</color>
+    <color name="aurora_light_4">#5FB8B3</color>
+    <color name="aurora_light_5">#CEF0E3</color>
+
+    <!-- Aurora animated bg stops (dark) — referenced by AuroraView in night mode -->
+    <color name="aurora_dark_base">#06141A</color>
+    <color name="aurora_dark_1">#0A2A2E</color>
+    <color name="aurora_dark_2">#1D6B5E</color>
+    <color name="aurora_dark_3">#2DD4A4</color>
+    <color name="aurora_dark_4">#0E7C8A</color>
+    <color name="aurora_dark_5">#08161C</color>
+
+    <!-- Glass tints — translucent overlays on top of aurora -->
+    <color name="glass_fill">#6BFFFFFF</color>          <!-- ~0.42 alpha white -->
+    <color name="glass_stroke">#8CFFFFFF</color>         <!-- ~0.55 alpha white -->
+    <color name="glass_chip">#1A0D6B6E</color>           <!-- ~0.10 teal — chip bg -->
+
+    <!-- Status / event accents -->
+    <color name="online_green">#10B981</color>
+    <color name="idle_orange">#F5B042</color>
+    <color name="warn">#F47171</color>
+    <color name="accept_green">#22C55E</color>
+
+    <!-- Tile colors kept for backwards-compat references; map onto teal -->
+    <color name="tile_blue">#0D6B6E</color>
+    <color name="tile_purple">#1D6B5E</color>
+    <color name="tile_gray">#5FB8B3</color>
+
+    <!-- Call-screen surfaces — aurora dark scrim -->
+    <color name="call_bg">#0A2A2E</color>
+    <color name="call_button">#33FFFFFF</color>
+</resources>

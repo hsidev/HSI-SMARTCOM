@@ -1,0 +1,486 @@
+-- Merging decision tree log ---
+manifest
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:2:1-103:12
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:2:1-103:12
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:2:1-103:12
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:2:1-103:12
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\c7037c650e7f63dc72225286ec82620a\transformed\viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3a347358b13a1901f4709358b2ed9945\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8605a899b8773ac145ece6082f168511\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\200be3265c2da2d7f39ccb64351fa845\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\1390ed0e93696117e0bd1340aa2458d6\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\a32efcd196d0bec2db3454ba4a61052a\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\MAX - DEV\.gradle\caches\transforms-3\f857ed6359b5be8e560853431861bafa\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\f7b882c152d7c18f4ac24bfc93bafd12\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e518fc09e9ebadc456c06404b092f124\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8848a2782bf9a6bb6a60c97957b5d2ed\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\fc1fa3c9bb04819bb481e180355a8187\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\585a83745d6f9e1fac22fc0bb53982d6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\30d526ea02ad71fbce5e405cfff95b4b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3d5a9a4578d2969d4bd4315ff0055d9a\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\66dc8b9ec968443c743a9777841e4739\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\0988849ee3e77325ef337f2ffafb2d11\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\aa9dac9ab2d258627f948822db9c060b\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\831154553d1c84c4abf19d8078d8e5bc\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\01f7d78fabd2acbda8eb52dcfdfcb4d8\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\0780361fbfc02d60bbedcf624638433b\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\093fd2e52a8fcd6b58e03256006286dc\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e184f8793a161536c01379421d5808c7\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\09105ff509fd54a92a41067aa5653918\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\884ff50124331334b950ccd18aba8e68\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\7394e92b1c8f049e2d75df259411992f\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2c5257ca0b4750fbc6993d9832ce9e8a\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\4c99685c9a3b53a84587d4da3afaf2a1\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\508ddba265082ca3aad22e746fe716a9\transformed\lifecycle-viewmodel-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8567d54fc520b85e5e6151c56c544810\transformed\lifecycle-runtime-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9c0d419c2a84932a876a9be5e46c69a8\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2acbe4481b7fc8c5f50b265534157997\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\5d7b28e2c337942c251313b95151289f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e0940d7b2b369d6364bcbb6b227ecf03\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\7192bc092133145dc42fdafeebe5edee\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2f19315d4b9ea45848b284ee34587948\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e8333ca665914a156343ce4413b08e05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\5e79708ee2a34915f13f34e2e57fff37\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\741f67f54b92bb66608a14c2bfe46110\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3cc5eec4d3d75ddd44c6f87e13376c5a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9f8c877c8681b091e214e9f229249373\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\b142b6c20290fb766ef825d652df3fe1\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.github.webrtc-sdk:android:125.6422.07] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9152d3df39054be3fb006ddb1921a9bd\transformed\android-125.6422.07\AndroidManifest.xml:11:1-14:12
+	package
+		INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.CHANGE_NETWORK_STATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:7:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:8:22-73
+uses-permission#android.permission.CHANGE_WIFI_MULTICAST_STATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:9:5-86
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:9:22-83
+uses-permission#android.permission.CAMERA
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:10:5-65
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:10:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:11:5-71
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:11:22-68
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:12:5-80
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:12:22-77
+uses-permission#android.permission.WAKE_LOCK
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:13:5-68
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:13:22-65
+uses-permission#android.permission.VIBRATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:14:5-66
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:14:22-63
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:16:5-77
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:16:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:17:5-87
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:17:22-84
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:18:5-77
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:18:22-74
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:19:5-81
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:19:22-78
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:20:5-81
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:20:22-78
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:21:5-95
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:21:22-92
+uses-feature#android.hardware.camera
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:23:5-85
+	android:required
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:23:58-82
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:23:19-57
+uses-feature#android.hardware.microphone
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:24:5-89
+	android:required
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:24:62-86
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:24:19-61
+application
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:26:5-102:19
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:26:5-102:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3a347358b13a1901f4709358b2ed9945\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3a347358b13a1901f4709358b2ed9945\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\200be3265c2da2d7f39ccb64351fa845\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\200be3265c2da2d7f39ccb64351fa845\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e8333ca665914a156343ce4413b08e05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e8333ca665914a156343ce4413b08e05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:31:9-35
+	android:label
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:30:9-41
+	android:roundIcon
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:29:9-54
+	android:icon
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:28:9-43
+	android:allowBackup
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:27:9-35
+	android:theme
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:32:9-46
+	android:usesCleartextTraffic
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:33:9-44
+activity#com.example.intercom.MainActivity
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:35:9-43:20
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:37:13-36
+	android:configChanges
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:38:13-74
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:36:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:39:13-42:29
+action#android.intent.action.MAIN
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:40:17-69
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:40:25-66
+category#android.intent.category.LAUNCHER
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:41:17-77
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:41:27-74
+activity#com.example.intercom.CallActivity
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:45:9-53:52
+	android:screenOrientation
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:53:13-49
+	android:turnScreenOn
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:51:13-40
+	android:showWhenLocked
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:50:13-42
+	android:launchMode
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:49:13-43
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:47:13-37
+	android:configChanges
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:48:13-74
+	android:theme
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:52:13-55
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:46:13-41
+activity#com.example.intercom.EmergencyBroadcastActivity
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:55:9-63:52
+	android:screenOrientation
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:63:13-49
+	android:turnScreenOn
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:61:13-40
+	android:showWhenLocked
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:60:13-42
+	android:launchMode
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:59:13-43
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:57:13-37
+	android:configChanges
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:58:13-74
+	android:theme
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:62:13-55
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:56:13-55
+service#com.example.intercom.IntercomService
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:65:9-68:56
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:67:13-37
+	android:foregroundServiceType
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:68:13-53
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:66:13-44
+receiver#com.example.intercom.IntercomCallReceiver
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:70:9-72:40
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:72:13-37
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:71:13-49
+receiver#com.example.intercom.BootReceiver
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:74:9-81:20
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:76:13-36
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:75:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:77:13-80:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:78:17-79
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:78:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:79:17-82
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:79:25-79
+receiver#com.example.intercom.IntercomWidgetProvider
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:83:9-92:20
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:85:13-36
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:84:13-51
+intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:86:13-88:29
+action#android.appwidget.action.APPWIDGET_UPDATE
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:87:17-84
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:87:25-81
+meta-data#android.appwidget.provider
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:89:13-91:59
+	android:resource
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:91:17-56
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:90:17-58
+receiver#com.example.intercom.WidgetActionReceiver
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:94:9-96:40
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:96:13-37
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:95:13-49
+service#com.example.intercom.DeviceListService
+ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:98:9-101:72
+	android:exported
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:100:13-37
+	android:permission
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:101:13-69
+	android:name
+		ADDED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml:99:13-46
+uses-sdk
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\c7037c650e7f63dc72225286ec82620a\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\c7037c650e7f63dc72225286ec82620a\transformed\viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3a347358b13a1901f4709358b2ed9945\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3a347358b13a1901f4709358b2ed9945\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8605a899b8773ac145ece6082f168511\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8605a899b8773ac145ece6082f168511\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\200be3265c2da2d7f39ccb64351fa845\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\200be3265c2da2d7f39ccb64351fa845\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\1390ed0e93696117e0bd1340aa2458d6\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\1390ed0e93696117e0bd1340aa2458d6\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\a32efcd196d0bec2db3454ba4a61052a\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\a32efcd196d0bec2db3454ba4a61052a\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\MAX - DEV\.gradle\caches\transforms-3\f857ed6359b5be8e560853431861bafa\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\MAX - DEV\.gradle\caches\transforms-3\f857ed6359b5be8e560853431861bafa\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\f7b882c152d7c18f4ac24bfc93bafd12\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\f7b882c152d7c18f4ac24bfc93bafd12\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e518fc09e9ebadc456c06404b092f124\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e518fc09e9ebadc456c06404b092f124\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8848a2782bf9a6bb6a60c97957b5d2ed\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8848a2782bf9a6bb6a60c97957b5d2ed\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\fc1fa3c9bb04819bb481e180355a8187\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\fc1fa3c9bb04819bb481e180355a8187\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\585a83745d6f9e1fac22fc0bb53982d6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\585a83745d6f9e1fac22fc0bb53982d6\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\30d526ea02ad71fbce5e405cfff95b4b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\30d526ea02ad71fbce5e405cfff95b4b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3d5a9a4578d2969d4bd4315ff0055d9a\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3d5a9a4578d2969d4bd4315ff0055d9a\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\66dc8b9ec968443c743a9777841e4739\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\66dc8b9ec968443c743a9777841e4739\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\0988849ee3e77325ef337f2ffafb2d11\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\0988849ee3e77325ef337f2ffafb2d11\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\aa9dac9ab2d258627f948822db9c060b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\aa9dac9ab2d258627f948822db9c060b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\831154553d1c84c4abf19d8078d8e5bc\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\831154553d1c84c4abf19d8078d8e5bc\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\01f7d78fabd2acbda8eb52dcfdfcb4d8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\01f7d78fabd2acbda8eb52dcfdfcb4d8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\0780361fbfc02d60bbedcf624638433b\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\0780361fbfc02d60bbedcf624638433b\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\093fd2e52a8fcd6b58e03256006286dc\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\093fd2e52a8fcd6b58e03256006286dc\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e184f8793a161536c01379421d5808c7\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e184f8793a161536c01379421d5808c7\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\09105ff509fd54a92a41067aa5653918\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\09105ff509fd54a92a41067aa5653918\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\884ff50124331334b950ccd18aba8e68\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\884ff50124331334b950ccd18aba8e68\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\7394e92b1c8f049e2d75df259411992f\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\7394e92b1c8f049e2d75df259411992f\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2c5257ca0b4750fbc6993d9832ce9e8a\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2c5257ca0b4750fbc6993d9832ce9e8a\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\4c99685c9a3b53a84587d4da3afaf2a1\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\4c99685c9a3b53a84587d4da3afaf2a1\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\508ddba265082ca3aad22e746fe716a9\transformed\lifecycle-viewmodel-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\508ddba265082ca3aad22e746fe716a9\transformed\lifecycle-viewmodel-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8567d54fc520b85e5e6151c56c544810\transformed\lifecycle-runtime-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\8567d54fc520b85e5e6151c56c544810\transformed\lifecycle-runtime-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9c0d419c2a84932a876a9be5e46c69a8\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9c0d419c2a84932a876a9be5e46c69a8\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2acbe4481b7fc8c5f50b265534157997\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2acbe4481b7fc8c5f50b265534157997\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\5d7b28e2c337942c251313b95151289f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\5d7b28e2c337942c251313b95151289f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e0940d7b2b369d6364bcbb6b227ecf03\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e0940d7b2b369d6364bcbb6b227ecf03\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\7192bc092133145dc42fdafeebe5edee\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\7192bc092133145dc42fdafeebe5edee\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2f19315d4b9ea45848b284ee34587948\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2f19315d4b9ea45848b284ee34587948\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e8333ca665914a156343ce4413b08e05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\e8333ca665914a156343ce4413b08e05\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\5e79708ee2a34915f13f34e2e57fff37\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\5e79708ee2a34915f13f34e2e57fff37\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\741f67f54b92bb66608a14c2bfe46110\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\741f67f54b92bb66608a14c2bfe46110\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3cc5eec4d3d75ddd44c6f87e13376c5a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\3cc5eec4d3d75ddd44c6f87e13376c5a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9f8c877c8681b091e214e9f229249373\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9f8c877c8681b091e214e9f229249373\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\b142b6c20290fb766ef825d652df3fe1\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\b142b6c20290fb766ef825d652df3fe1\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [io.github.webrtc-sdk:android:125.6422.07] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9152d3df39054be3fb006ddb1921a9bd\transformed\android-125.6422.07\AndroidManifest.xml:13:3-72
+MERGED from [io.github.webrtc-sdk:android:125.6422.07] C:\Users\MAX - DEV\.gradle\caches\transforms-3\9152d3df39054be3fb006ddb1921a9bd\transformed\android-125.6422.07\AndroidManifest.xml:13:3-72
+	android:targetSdkVersion
+		INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from F:\PROJECTS2026\INTERCOm\files\intercom-test\intercom-test\android\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.intercom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.intercom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\MAX - DEV\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\MAX - DEV\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
